@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deylo 개인정보처리방침</title>
+    <style>
+      :root {
+        color: #1d2633;
+        background: #f5f7fa;
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.6;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      main {
+        width: min(980px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 48px 0;
+      }
+
+      header,
+      section {
+        border: 1px solid #dfe5ee;
+        border-radius: 8px;
+        background: #ffffff;
+        box-shadow: 0 14px 35px rgba(15, 23, 42, 0.06);
+      }
+
+      header {
+        padding: 28px;
+      }
+
+      section {
+        margin-top: 14px;
+        padding: 22px;
+      }
+
+      .brand {
+        display: inline-grid;
+        width: 42px;
+        height: 42px;
+        margin-bottom: 18px;
+        place-items: center;
+        border-radius: 8px;
+        background: #ffca2f;
+        color: #121820;
+        font-weight: 900;
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+        letter-spacing: 0;
+      }
+
+      h1 {
+        font-size: clamp(28px, 5vw, 42px);
+        line-height: 1.15;
+      }
+
+      h2 {
+        font-size: 19px;
+      }
+
+      h3 {
+        margin-top: 14px;
+        font-size: 16px;
+      }
+
+      p {
+        margin: 10px 0 0;
+        color: #526072;
+      }
+
+      ul {
+        margin: 12px 0 0;
+        padding-left: 22px;
+        color: #526072;
+      }
+
+      li + li {
+        margin-top: 6px;
+      }
+
+      table {
+        width: 100%;
+        margin-top: 14px;
+        border-collapse: collapse;
+        font-size: 14px;
+      }
+
+      th,
+      td {
+        border: 1px solid #dfe5ee;
+        padding: 10px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        background: #f0f3f8;
+        color: #1d2633;
+        font-weight: 900;
+      }
+
+      .notice {
+        border-color: #f5d36d;
+        background: #fff8db;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        border-radius: 8px;
+        background: #121820;
+        color: #ffffff;
+        font-weight: 800;
+        padding: 0 14px;
+        text-decoration: none;
+      }
+
+      .button.secondary {
+        border: 1px solid #dfe5ee;
+        background: #ffffff;
+        color: #1d2633;
+      }
+
+      footer {
+        margin-top: 18px;
+        color: #778295;
+        font-size: 13px;
+        text-align: center;
+      }
+
+      @media (max-width: 720px) {
+        table,
+        tbody,
+        tr,
+        th,
+        td {
+          display: block;
+        }
+
+        tr + tr {
+          margin-top: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="brand">D</span>
+        <h1>Deylo 개인정보처리방침</h1>
+        <p>
+          이 개인정보처리방침은 Deylo Android 앱(`com.deylo.app`)과 Deylo 운영 서비스가 이용자의 개인정보와
+          위치정보를 어떻게 수집, 이용, 보관, 삭제하는지 설명합니다.
+        </p>
+        <div class="actions">
+          <a class="button" href="mailto:support@deylo.app?subject=Deylo%20privacy%20inquiry">개인정보 문의</a>
+          <a class="button secondary" href="./account-deletion.html">계정 및 데이터 삭제 요청</a>
+        </div>
+      </header>
+
+      <section>
+        <h2>1. 처리 주체와 연락처</h2>
+        <p>
+          앱 이름은 Deylo이며, 개인정보 문의와 계정 삭제 요청은 아래 연락처로 접수할 수 있습니다.
+        </p>
+        <ul>
+          <li>앱 이름: Deylo</li>
+          <li>패키지명: com.deylo.app</li>
+          <li>문의: support@deylo.app</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. 수집하는 개인정보</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>분류</th>
+              <th>항목</th>
+              <th>수집 목적</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>계정 정보</td>
+              <td>이메일, 이름, 전화번호, 사용자/드라이버 역할, Supabase 사용자 ID, 약관 및 개인정보 동의 기록</td>
+              <td>회원가입, 로그인, 계정 식별, 드라이버와 사용자 연결, 고객지원, 계정 삭제 처리</td>
+            </tr>
+            <tr>
+              <td>프로필 정보</td>
+              <td>프로필 사진, 드라이버 초대 코드, 연동된 사용자/드라이버 정보</td>
+              <td>전담 드라이버 연결, 연결 대상 확인, 앱 화면 표시</td>
+            </tr>
+            <tr>
+              <td>위치 및 이동 정보</td>
+              <td>현재 위치, 픽업 위치, 목적지, 경로, 지도 검색어, 위치 업데이트 시간</td>
+              <td>픽업 위치 확인, 드라이버 위치 표시, 목적지 경로 안내, 운행 상태 확인</td>
+            </tr>
+            <tr>
+              <td>서비스 이용 정보</td>
+              <td>호출, 예약, 운행 상태, 도착 완료 이벤트, 출퇴근 기록, 급여 설정, 차량일지, 정비 기록</td>
+              <td>호출/예약/운행 처리, 출퇴근 및 정산 지원, 차량 관리, 운영 이력 확인</td>
+            </tr>
+            <tr>
+              <td>기기 및 알림 정보</td>
+              <td>푸시 토큰, 알림 설정, 앱/기기 식별자, 네트워크 및 접속 정보</td>
+              <td>호출/예약/출퇴근 알림, 기기 연결 유지, 보안 및 장애 대응</td>
+            </tr>
+            <tr>
+              <td>진단 정보</td>
+              <td>앱 오류 로그, 크래시 로그, 성능 및 진단 정보</td>
+              <td>오류 분석, 안정성 개선, 보안 및 품질 관리</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>3. 위치정보 이용</h2>
+        <p>
+          Deylo는 앱 사용 중 필요한 경우에만 위치 권한을 요청합니다. 위치정보는 픽업 위치 설정, 드라이버 위치 표시,
+          목적지 경로 안내, 도착 판정 등 서비스 핵심 기능에 사용됩니다. 백그라운드 위치 권한은 현재 요청하지 않습니다.
+          위치 권한을 거부하면 지도, 픽업, 경로 안내, 실시간 위치 관련 기능이 제한될 수 있습니다.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. 개인정보의 이용 및 공유</h2>
+        <p>
+          Deylo는 수집한 개인정보를 위 목적 범위 안에서 이용합니다. 개인정보를 판매하지 않습니다. 서비스 제공을 위해
+          아래의 처리업체 또는 외부 서비스가 사용될 수 있습니다.
+        </p>
+        <ul>
+          <li>Supabase: 인증, 프로필, 서비스 데이터 저장 및 권한 관리</li>
+          <li>Deylo API 서버: 호출, 예약, 운행, 알림, 계정 삭제 처리</li>
+          <li>Firebase Cloud Messaging 및 Expo Notifications: 푸시 알림 발송</li>
+          <li>Firebase Crashlytics: 앱 오류와 크래시 진단</li>
+          <li>Mapbox, OpenStreetMap, OpenFreeMap 또는 자체 지도/라우팅 서버: 지도, 검색, 경로, 역지오코딩</li>
+          <li>호스팅, 데이터베이스, 로그, 보안 운영에 필요한 인프라 제공자</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. 보안</h2>
+        <p>
+          Deylo는 개인정보 전송 시 HTTPS 등 현대적인 암호화 통신을 사용합니다. 서비스 데이터는 권한 정책과 운영 접근
+          통제를 적용해 관리하며, 운영상 필요한 인원과 시스템만 접근할 수 있도록 제한합니다.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. 보관 및 삭제</h2>
+        <p>
+          개인정보는 계정 유지 및 서비스 제공에 필요한 기간 동안 보관합니다. 계정 삭제 요청이 접수되면 계정과 관련 서비스
+          데이터를 삭제하거나 익명 처리합니다. 다만 법령 준수, 정산, 분쟁 대응, 보안, 부정 사용 방지를 위해 필요한 최소
+          기록은 정해진 기간 동안 보관될 수 있으며, 보관 사유가 종료되면 삭제하거나 익명 처리합니다.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. 이용자의 선택과 권리</h2>
+        <ul>
+          <li>이용자는 앱 권한 설정에서 위치와 알림 권한을 변경할 수 있습니다.</li>
+          <li>이용자는 계정 화면에서 계정 및 데이터 삭제를 요청할 수 있습니다.</li>
+          <li>앱 접근이 어려운 경우 공개 계정 삭제 페이지 또는 support@deylo.app으로 요청할 수 있습니다.</li>
+          <li>개인정보 열람, 정정, 삭제, 처리 제한 문의는 support@deylo.app으로 접수할 수 있습니다.</li>
+        </ul>
+      </section>
+
+      <section class="notice">
+        <h2>8. 아동 개인정보</h2>
+        <p>
+          Deylo는 아동을 대상으로 하는 앱이 아니며, 아동의 개인정보를 고의로 수집하지 않습니다. 관련 문의가 접수되면
+          필요한 확인 후 삭제 또는 제한 조치를 진행합니다.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. 변경 사항</h2>
+        <p>
+          개인정보처리방침이 변경되는 경우 이 페이지의 시행일을 업데이트합니다. 중요한 변경이 있는 경우 앱 또는 서비스
+          내 공지로 안내할 수 있습니다.
+        </p>
+      </section>
+
+      <footer>Effective date: 2026-05-28</footer>
+    </main>
+  </body>
+</html>
