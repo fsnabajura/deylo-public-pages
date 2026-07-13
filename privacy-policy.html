@@ -215,8 +215,8 @@
             </tr>
             <tr>
               <td>위치 및 이동 정보</td>
-              <td>현재 위치, 픽업 위치, 목적지, 경로, 지도 검색어, 위치 업데이트 시간</td>
-              <td>픽업 위치 확인, 드라이버 위치 표시, 목적지 경로 안내, 운행 상태 확인</td>
+              <td>현재 위치, 백그라운드 위치, 픽업 위치, 목적지, 경로, 지도 검색어, 위치 업데이트 시간, 등록 장소와 도착·이탈 이벤트</td>
+              <td>픽업 위치 확인, 드라이버 위치 표시, 목적지 경로 안내, 운행 상태 확인, 승인된 일상픽업 장소 도착·이탈 알림</td>
             </tr>
             <tr>
               <td>서비스 이용 정보</td>
@@ -240,9 +240,11 @@
       <section>
         <h2>3. 위치정보 이용</h2>
         <p>
-          Deylo는 앱 사용 중 필요한 경우에만 위치 권한을 요청합니다. 위치정보는 픽업 위치 설정, 드라이버 위치 표시,
-          목적지 경로 안내, 도착 판정 등 서비스 핵심 기능에 사용됩니다. 백그라운드 위치 권한은 현재 요청하지 않습니다.
-          위치 권한을 거부하면 지도, 픽업, 경로 안내, 실시간 위치 관련 기능이 제한될 수 있습니다.
+          Deylo는 지도와 운행 기능을 사용할 때 위치 권한을 요청합니다. 드라이버가 일상픽업 장소 공유를 별도로 승인하면,
+          앱을 사용하지 않는 동안에도 Android 지오펜스를 통해 등록 장소의 도착과 이탈을 판정하기 위해 백그라운드 위치를
+          사용합니다. 요청자는 장소, 요일, 시간과 알림 활성화를 설정할 수 있고, 드라이버는 공유를 승인, 일시정지 또는
+          철회할 수 있습니다. 요청자에게는 도착·이탈 알림만 제공되며 실시간 좌표는 제공되지 않습니다. 위치 권한을 거부하면
+          일상픽업 장소 감시, 지도, 픽업, 경로 안내와 실시간 위치 관련 기능이 제한될 수 있습니다.
         </p>
       </section>
 
@@ -276,6 +278,8 @@
           개인정보는 계정 유지 및 서비스 제공에 필요한 기간 동안 보관합니다. 계정 삭제 요청이 접수되면 계정과 관련 서비스
           데이터를 삭제하거나 익명 처리합니다. 다만 법령 준수, 정산, 분쟁 대응, 보안, 부정 사용 방지를 위해 필요한 최소
           기록은 정해진 기간 동안 보관될 수 있으며, 보관 사유가 종료되면 삭제하거나 익명 처리합니다.
+          원시 지오펜스 관측 기록은 중복 방지, 오프라인 재전송과 장애 대응을 위해 최대 30일 보관합니다. 장소 설정과
+          도착·이탈 이력은 이용자가 장소를 삭제하거나 계정을 삭제할 때 함께 삭제됩니다.
         </p>
       </section>
 
@@ -283,6 +287,7 @@
         <h2>7. 이용자의 선택과 권리</h2>
         <ul>
           <li>이용자는 앱 권한 설정에서 위치와 알림 권한을 변경할 수 있습니다.</li>
+          <li>드라이버는 계정의 일상픽업 장소 알림 화면에서 백그라운드 위치 공유를 일시정지하거나 철회할 수 있습니다.</li>
           <li>이용자는 계정 화면에서 계정 및 데이터 삭제를 요청할 수 있습니다.</li>
           <li>앱 접근이 어려운 경우 공개 계정 삭제 페이지 또는 webxrhub@gmail.com으로 요청할 수 있습니다.</li>
           <li>개인정보 열람, 정정, 삭제, 처리 제한 문의는 webxrhub@gmail.com으로 접수할 수 있습니다.</li>
@@ -305,7 +310,21 @@
         </p>
       </section>
 
-      <footer>Effective date: 2026-05-28</footer>
+      <section>
+        <h2>10. Operational push messages</h2>
+        <p>
+          Deylo may send service, account, safety, reservation, or ride-operation notices through push notifications and the in-app inbox.
+          These messages are used for app functionality and developer communications, not advertising. Users can manage non-critical
+          notification categories from the Account notification settings screen.
+        </p>
+        <p>
+          To send and audit these notices, Deylo stores push tokens, notification category preferences, message records, recipient status,
+          and delivery results. Lock-screen notification text should not include phone numbers, precise addresses, authentication codes,
+          or other sensitive personal details.
+        </p>
+      </section>
+
+      <footer>Effective date: 2026-07-13</footer>
     </main>
   </body>
 </html>
